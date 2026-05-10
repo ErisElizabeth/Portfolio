@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js Basic Template</title>
+    <style>
+      /* Ensure the canvas fills the entire screen */
+      body {
+        margin: 0;
+        background-color: #000;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Use an importmap to point to the official Three.js CDN -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@latest/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@latest/examples/jsm/"
+        }
+      }
+    </script>
+
+    <!--
+      Keep the Three.js scene in main.js so the tutorial code has one home.
+      Your live server will still update the page whenever main.js changes.
+    -->
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

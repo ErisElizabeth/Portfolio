@@ -1,0 +1,13 @@
+/* Remove default margins and hide scrollbars */
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #000;
+}
+
+/* Make the canvas fill the entire viewport */
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
